@@ -1,0 +1,32 @@
+.container{
+  width: 60%;
+  margin: auto;
+}
+
+
+.search-bar{
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 8px 12px;
+  width: 100%;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar input{
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 8px;
+}
+
+.icon-left{
+  margin-right: 10px;
+  color: #2c7be5;
+}
+
+.title h1{
+  color: #2c7be5;
+}

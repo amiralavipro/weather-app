@@ -1,0 +1,9 @@
+body{
+  background : linear-gradient(
+    to bottom,
+    #f0f8ff 0%,
+    #a8d8ff 50%,
+    #1987fc 100%
+  );
+  min-height: 100vh;
+}

@@ -1,0 +1,44 @@
+.extended-forecast {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.forecast-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.forecast-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.forecast-icon {
+  width: 80px;
+  height: 80px;
+}
+
+.temp {
+  font-size: 20px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+.day {
+  font-size: 20px;
+  color: #2c7be5;
+}
+
+.title{
+  color: #34495e;
+  margin-top: 20px;
+}
